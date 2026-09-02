@@ -1,0 +1,14 @@
+# secrets
+.env
+pipeline/.env
+runs/*/.env
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+
+# os
+.DS_Store
